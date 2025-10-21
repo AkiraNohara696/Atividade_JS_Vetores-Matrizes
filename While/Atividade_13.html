@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 13</title>
+</head>
+<body>
+
+    <h3>Atividade 13</h3>
+    <h4>Faça um programa que leia um número inteiro e exiba os seus
+        dígitos separadamente usando o loop "while".</h4>
+
+        <script>
+
+            let numero = parseInt(prompt("Digite seu número: "))
+
+            while(numero > 0){
+                let digito = numero % 10
+                document.write(digito + "<br>")
+                numero = Math.floor(numero / 10)
+            }
+
+        </script>
+    
+</body>
+</html>

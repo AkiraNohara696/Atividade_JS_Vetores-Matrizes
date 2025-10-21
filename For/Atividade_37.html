@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 37</title>
+</head>
+<body>
+
+    <h3>Atividade 37</h3>
+    <h4>Faça um programa que leia um número inteiro
+        e exiba se ele é um número primo</h4>
+
+        <script>
+
+            let num = parseInt(prompt("Digite aqui seu número: "))
+            let TotalDiv = 0
+            
+            for(let i = 0; i <= num; i++){
+                if(num % i == 0){
+                    TotalDiv++
+                }
+            }
+
+            if(TotalDiv == 2){
+                document.write("Primo")
+            }
+
+        </script>
+
+</body>
+</html>

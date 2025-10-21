@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 29</title>
+</head>
+<body>
+
+    <h3>Atividade 29</h3>
+    <h4>Escreva um programa que calcule o fatorial de um
+        número inteiro inserido pelo usuário usando o loop "do-while".</h4>
+
+        <script>
+
+        let fat = parseInt(prompt("Digite o número aqui: "))
+        let calcule = 1
+
+        do{
+            calcule *= fat
+            fat--
+        }while(fat > 1)
+
+        document.write(calcule)
+
+        </script>
+
+</body>
+</html>
