@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 80</title>
+</head>
+<body>
+
+    <h3>Atividade 80</h3>
+    <h4>Crie um programa que leia o nome e a idade de várias pessoas
+        até que o nome "fim" seja informado. Ao final, exiba a média das idades.</h4>
+
+
+        <script>
+
+            let num = 1
+            let soma = 0
+            let idade = []
+
+            for(let i = 0; i < num; i++){
+                 nome = prompt("Seu nome: ")
+                 if(nome == "fim"){
+                    num = 0
+                }else{
+                    let arm_b = parseInt(prompt("Digite sua idade:"))
+                    idade.push(arm_b)
+                    soma += arm_b
+                }
+                num++
+
+            }
+
+            let media = soma / idade.length
+
+            document.write(media)
+
+        </script>
+
+</body>
+</html>

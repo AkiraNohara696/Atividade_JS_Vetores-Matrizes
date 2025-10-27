@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 84</title>
+</head>
+<body>
+
+    <h3>Atividade 84</h3>
+    <h4>Faça um programa que leia 5 números inteiros e exiba quantos deles são pares.</h4>
+
+    <script>
+
+        let num = []
+
+        for(let i = 0; i< 5; i++){
+            num[i] = parseInt(prompt("Digite o " + (i+1) + "° número"))
+            if(num[i] % 2 == 0){
+                document.write(num[i] + "<br>")
+            }
+        }
+
+    </script>
+
+</body>
+</html>

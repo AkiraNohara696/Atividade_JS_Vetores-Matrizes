@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 46</title>
+</head>
+<body>
+
+    <h3>Atividade 46</h3>
+    <h4>Escreva um programa que leia um número inteiro e exiba a 
+        soma de todos os números pares entre 1 e o número lido usando o loop "while".</h4>
+    
+        <script>
+
+            let inteiro = parseInt(prompt("Digite o número inteiro: "))
+            let soma = 0
+            let valida = 1
+
+            while(valida <= inteiro){
+                
+                if(valida % 2 == 0){
+                    soma += valida
+                }
+                valida++
+            }
+
+            document.write("Total: " + soma)
+
+        </script>
+
+</body>
+</html>

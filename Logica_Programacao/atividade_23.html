@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 23</title>
+</head>
+<body>
+
+    <h3>Atividade 23</h3>
+    <h4>Escreva um programa que leia o nome de um mês e exiba a quantidade de dias que ele possui. Considere apenas meses válidos.</h4>
+
+    <script>
+        let mes =  parseInt(prompt("Digite o mes que quer saber os dias:   Exemplo 10"))
+        let ano = parseInt(prompt("Digite o Ano:   Exemplo 2020"))
+
+        let ult_dia_mes =  new Date(ano, mes, 0)
+        let numero_dias = ult_dia_mes.getDate()
+
+    document.write("Tem um total de " + numero_dias + " dias")
+
+    </script>
+    
+</body>
+</html>

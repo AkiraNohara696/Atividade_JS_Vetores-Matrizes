@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 105</title>
+</head>
+<body>
+
+    <h3>Atividade 105</h3>
+    <h4>Faça um programa que leia uma matriz 4x4 de números 
+        inteiros e exiba a soma dos elementos de cada coluna.</h4>
+
+         <script>
+
+            let matriz = []
+            let soma = [0,0,0,0]
+
+            for(let i = 0; i < 4; i++){
+                matriz[i] = []
+                for(let j = 0; j < 4; j++){
+                    let valores = parseInt(prompt("Digite seu número: "))
+                    matriz[i][j] = valores
+                    soma[j] += valores
+                }
+            }
+
+            for(let i = 0; i < 4; i++){
+                for(let j = 0; j < 4; j++){
+                    document.write(matriz[i][j] + " ")
+                }
+                document.write("<br>")
+            }
+
+            for(let j = 0; j < 4; j++){
+                document.write("<br>Soma de cada Coluna: " + soma[j])
+            }
+
+        </script>
+    
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 56</title>
+</head>
+<body>
+
+    <h3>Atividade 56</h3>
+    <h4>Crie um programa que leia um número inteiro positivo e 
+        exiba todos os divisores desse número usando o loop "do-while".</h4>
+
+        <script>
+
+            let num = parseInt(prompt("Dgite seu número aqui: "))
+            let divisor = 1
+
+            do{
+
+                if(num % divisor == 0){
+                    document.write(divisor + "<br>")
+                }
+                divisor++
+
+            }while(divisor <= num)
+
+
+        </script>
+    
+</body>
+</html>

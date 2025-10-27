@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 98</title>
+</head>
+<body>
+
+    <h3>Atividade 98</h3>
+    <h4>Crie um programa que leia uma matriz 3x3 de números
+         inteiros e exiba a soma dos elementos da diagonal principal.</h4>
+
+    <script>
+
+        let matriz = []
+        let soma = 0
+
+        for(let i = 0; i < 3; i++){
+            matriz[i] = []
+            for(let j = 0; j < 3; j++){
+                let valores = parseInt(prompt("Digite os números da Matriz 3x3: "))
+                matriz[i][j] = valores
+            }
+        }
+
+        for(let i = 0; i < 3; i++){
+            for(let j = 0; j < 3; j++){
+                document.write(matriz[i][j] + " ")
+                if(i == j){
+                    soma += matriz[i][j]
+                }
+            }
+            document.write("<br>")
+        }
+
+
+        document.write("<br>Total: " + soma)
+
+    </script>
+
+</body>
+</html>

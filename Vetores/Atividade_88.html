@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 88</title>
+</head>
+<body>
+
+    <h3>Atividade 88</h3>
+    <h4>Escreva um programa que leia 5 números inteiros 
+        e calcule a média dos valores pares e a média dos valores ímpares.</h4>
+
+        <script>
+            let num = []
+            let soma_par = 0
+            let soma_impar = 0
+            let cont_par = 0
+            let cont_impar = 0
+
+            for(let i = 0; i < 5; i++){
+                num[i] = parseInt(prompt("Digite o seu " + (i+1) + "° Numero")) 
+                if(num[i] % 2 == 0){
+                     soma_par += num[i]
+                     cont_par++
+                }else if(num[i] % 2 == 1){
+                    soma_impar += num[i]
+                    cont_impar++
+                }
+            }
+
+            let media_par = soma_par / cont_par
+            let media_impar = soma_impar / cont_impar
+
+            document.write("Media par: " + media_par.toFixed(2) + "<br> Media Impar: " + media_impartoFixed(2))
+
+        </script>
+
+</body>
+</html>

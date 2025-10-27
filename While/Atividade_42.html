@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 42</title>
+</head>
+<body>
+
+    <h3>Atividade 42</h3>
+    <h4>Faça um programa que leia um número inteiro 
+        e exiba se ele é um número primo usando o loop "while".</h4>
+
+        <script>
+            let num = parseInt(prompt("Digite seu número aqui: ")) //Solicita um número ao usario
+            let divisor = 1; // numero que iremos dividir para saber a sobra
+            let totalDivisores = 0 // vai ajudar o while a não ficar em dúvida, pois ele ficaria 
+            //loop por não ter uma continuidade
+
+            while(divisor <= num){ // enquanto divisor for menor que numero do usuario ele continua
+                if(num % divisor == 0){ // calculo de sobre, que caso o valor dele seja 0 vai chegar a 1
+                    totalDivisores += 1
+                } 
+                divisor += 1 // finalização de loop
+            }
+
+            if(totalDivisores == 2){ // assume se é primo
+                document.write(num + " é primo");
+            }
+        </script>
+
+</body>
+</html>

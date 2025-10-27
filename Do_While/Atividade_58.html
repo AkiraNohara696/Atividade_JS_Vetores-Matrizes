@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 58</title>
+</head>
+<body>
+
+    <h3>Atividade 58</h3>
+    <h4>Escreva um programa que leia um número inteiro e 
+        exiba a sequência de Fibonacci até o número lido usando o loop "do-while".</h4>
+
+        <script>
+
+            let num = parseInt(prompt("Digite seu número aqui:"))
+            let a = 0
+            let b = 1
+
+            do{
+                document.write(a + "<br>")
+                let temp = a + b
+                a = b
+                b = temp
+
+            }while(a <= num)
+
+        </script>
+
+</body>
+</html>

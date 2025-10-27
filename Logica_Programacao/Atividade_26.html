@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 26</title>
+</head>
+<body>
+
+    <h3>Atividade 26</h3>
+    <h4>Escreva um programa que leia o código de um produto e a quantidade comprada, e exiba o valor total a ser pago. Considere que cada produto tem um preço diferente.</h4>
+
+    <script>
+
+        const produtos = {
+
+           "001":  {nome: "banana", preco: 23.00},
+           "002":  {nome: "maca", preco: 15.00},
+           "003":  {nome: "laranja", preco: 12.50},
+           "004":  {nome: "macarrão", preco: 10.00},
+           "005":  {nome: "arroz", preco: 12.50},
+           "006":  {nome: "feijão", preco: 8.00},
+           "007":  {nome: "frango", preco: 23.59} 
+
+        }
+
+        for(let codigo in produtos){
+            
+            const produto = produtos[codigo];
+            document.write(`Codigo: ${codigo} - Produto : ${produto.nome} - R$${produto.preco.toFixed(2)} <br>`)
+        }
+
+
+        let nome_produto_codigo = prompt("Digite o codigo do produto: ")
+        let quantidade = parseFloat(prompt("Digite a quantidade do produto: "))
+
+     if (produtos[nome_produto_codigo] && quantidade > 0) {
+    const produto = produtos[nome_produto_codigo];
+    const total = produto.preco * quantidade;
+
+            document.write(`Total da sua compra: ${total.toFixed(2)} <br>` )
+
+        }
+
+
+    </script>
+
+</body>
+</html>

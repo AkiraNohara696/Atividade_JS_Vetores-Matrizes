@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 86</title>
+</head>
+<body>
+
+    <h3>Atividade 86</h3>
+    <h4>Crie um programa que leia 10 números inteiros e exiba-os em ordem crescente.</h4>
+
+    <script>
+
+        let num = []
+
+        for(let  i = 0; i < 10; i++){
+            num[i] = parseInt(prompt("Digite o " + (i+1) + "° número: "))
+        }
+        num.sort((a,b) => a - b)
+        document.write(num)
+
+    </script>
+
+</body>
+</html>

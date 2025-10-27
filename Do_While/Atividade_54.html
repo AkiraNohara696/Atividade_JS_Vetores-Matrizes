@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 54</title>
+</head>
+<body>
+
+    <h3>Atividade 54</h3>
+    <h4>Faça um programa que leia 5 números inteiros usando o
+        loop "do-while" e exiba a média aritmética dos valores lidos.</h4>
+
+        <script>
+
+            let num = []
+            let soma = 0
+
+            do{
+                let arm_b = parseInt(prompt("Digite o " + num.length + "° Número"))
+                num.push(arm_b) 
+                soma += arm_b
+
+            }while(num.length <= 4)
+        
+            let media = soma / num.length
+                document.write("Media: " + media)
+
+        </script>
+
+</body>
+</html>

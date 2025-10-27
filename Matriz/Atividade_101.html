@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 101</title>
+</head>
+<body>
+    
+    <h3>Atividade 101</h3>
+    <h4>Crie um programa que leia uma matriz 4x4 de números
+        inteiros e exiba a média aritmética dos elementos.</h4>
+
+        <script>
+
+            let matriz = []
+            let soma = 0
+
+            for(let i = 0; i < 4; i++){
+                matriz[i] = []
+                for(let j = 0; j < 4; j++){
+                    let valores = parseInt(prompt("Digite seu número: "))
+                    matriz[i][j] = valores
+                    soma += valores
+                }
+            }
+
+            let media = soma / 16
+
+            for(let i = 0; i < 4; i++){
+                for(let j = 0; j < 4; j++){
+                    document.write(matriz[i][j] + " ")
+                }
+                document.write("<br>")
+            }
+
+            document.write("<br>Media: " + media.toFixed(2))
+
+        </script>
+
+</body>
+</html>

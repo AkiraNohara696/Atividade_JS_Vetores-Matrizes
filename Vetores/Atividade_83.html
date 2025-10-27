@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 83</title>
+</head>
+<body>
+
+    <h3>Atividade 83</h3>
+    <h4>Crie um programa que leia 7 números inteiros e
+        exiba a média aritmética dos valores lidos.</h4>
+    
+        <script>
+
+            let num = []
+            let soma = 0
+
+            for(let i = 0; i < 7; i++){
+                num[i] = parseInt(prompt("Digite seu " + (i+1) + "° seu primeiro número"))
+                soma += num[i]
+            }
+
+            let media = soma / num.length
+            
+            document.write(media)
+
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 24</title>
+</head>
+<body>
+
+    <h3>Atividade 24</h3>
+    <h4>Crie um programa que leia três números inteiros e exiba-os em ordem crescente.</h4>
+
+
+    <script>
+        let numero_1 = parseFloat(prompt("digite o primeiro Número: "))
+        let numero_2 = parseFloat(prompt("digite o segundo Número: "))
+        let numero_3 = parseFloat(prompt("digite o terceiro Número: "))
+
+        let numeros = [numero_1, numero_2, numero_3]
+        numeros.sort((a,b) => a - b);
+
+        document.write("A ordem crescente é: " + numeros)
+        
+
+    </script>
+    
+    
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 81</title>
+</head>
+<body>
+
+    <h3>Atividade 81</h3>
+    <h4>Faça um programa que leia 5 números 
+        inteiros e exiba-os na ordem inversa em que foram digitados.</h4>
+
+        <script>
+            
+            let num = []
+
+            for(let i = 0; i < 5; i++){
+                num[i] = parseInt(prompt("Digite a lista: "))
+            }
+
+            for(let i = 4; i >= 0; i--){
+                document.write(num[i] + "<br>")
+            }
+
+        </script>
+
+</body>
+</html>

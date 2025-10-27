@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 104</title>
+</head>
+<body>
+
+    <h3>Atividade 104</h3>
+    <h4>Crie um programa que leia uma matriz 3x3 de números 
+        inteiros e verifique se ela é simétrica (igual à sua transposta).</h4>
+    
+    <script>
+
+            let matriz = []
+
+            for(let i = 0; i < 3; i++){
+                matriz[i] = []
+                for(let j = 0; j < 3; j++ ){
+                    let valores = parseInt(prompt("Digite os valores da matriz 3x3"))
+                    matriz[i][j] = valores  
+                }
+            }
+
+            for(let i = 0; i < 3; i++){
+                for(let j = 0; j < 3; j++){
+                    document.write(matriz[i][j] + " ")
+                }
+                            document.write("<br>")
+            }
+
+            let simetrica = true
+            for(let i = 0; i < 3; i ++){
+                for(let j = 0; j < 3; j++){
+                    if(matriz[i][j] !== matriz[j][i]){
+                        simetrica = false
+                    }
+                }
+            }
+
+            if(simetrica == true){
+                document.write("<br> Simetrica")
+            }else if(simetrica == false){
+                document.write("<br> Sem Simetria")
+            }
+
+
+    </script>
+
+</body>
+</html>

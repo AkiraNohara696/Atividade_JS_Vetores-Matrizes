@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 91</title>
+</head>
+<body>
+    
+    <h3>Atividade 91</h3>
+    <h4>Escreva um programa que leia 10 números inteiros
+        e exiba a soma dos valores positivos e a soma dos valores negativos.</h4>
+
+        <script>
+
+            let num = []
+            let soma_positivo = 0
+            let soma_negativo = 0
+
+            for(let i = 0; i < 10; i++){
+                num[i] = parseInt(prompt("Digite seu " + (i+1) + "° Numero"))
+                if(num[i] > 0){
+                    soma_positivo += num[i]
+                }else if(num[i] < 0){
+                    soma_negativo += num[i]
+                }
+            }
+
+            document.write("Total da soma no positivo: " + soma_positivo + "<br>Total da soma no negativo: " + soma_negativo)
+
+        </script>
+
+</body>
+</html>

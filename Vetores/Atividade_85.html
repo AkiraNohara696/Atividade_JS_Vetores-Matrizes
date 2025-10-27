@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 85</title>
+</head>
+<body>
+
+    <h3>Atividade 85</h3>
+    <h4>Escreva um programa que leia 5 números inteiros 
+        e exiba o maior e o menor valor digitado.</h4>
+
+        <script>
+
+            let num = []
+
+            for(let i = 0; i < 5; i++){
+                num[i] = parseInt(prompt("Digite aqui seu " + (i+1) + "° Numero: "))
+            } 
+
+            let maior = num[0]
+            let menor = num[0]
+
+            for(let i = 0; i < 5; i++){
+                if(num[i] > maior){
+                    maior = num[i]
+                }else if(num[i] < menor){
+                    menor = num[i]
+                }
+            }
+
+            document.write("Maior: " + maior + "<br>")
+            document.write("Menor: " + menor + "<br>")
+
+        </script>
+
+</body>
+</html>

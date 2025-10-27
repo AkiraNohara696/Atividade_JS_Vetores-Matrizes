@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 04</title>
+</head>
+<body>
+
+    <h3>Atividade 04</h3>
+    <h4>Faça um programa que receba três notas de um aluno (cada nota de 0 a 10) e calcule a 
+        média ponderada considerando pesos 2, 3 e 5 para as notas, respectivamente</h4>
+
+        <script>
+            let nota1 = parseFloat(prompt("Digite a primeira nota: "))
+            let nota2 = parseFloat(prompt("Digite a primeira nota: "))
+            let nota3 = parseFloat(prompt("Digite a primeira nota: "))
+
+            let media = (nota1 + nota2 + nota3) / 3
+
+            if(media >= 6 ){
+                document.write("Sua nota foi: " + media + "<br> Parabéns você foi aprovado!")
+            }else if(media == 5 ){
+             document.write("Sua nota foi: " + media + "<br> Você está de recuperação!")   
+            }else{
+                document.write("Sua nota foi: " + media + "<br> Reprovado, terá que estudar isso de novo!")   
+            }
+
+        </script>
+    
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 50</title>
+</head>
+<body>
+
+    <h3>Atividade 50</h3>
+    <h4>Crie um programa que leia o nome e a idade de várias pessoas usando o loop "while"
+        até que o nome "fim" seja informado. Ao final, exiba a média das idades.</h4>
+
+        <script>
+            let idade = []
+            let soma = 0
+            let nome = prompt("Digite seu nome")
+
+            
+            while(nome != "fim"){
+
+                let arm_b = parseInt(prompt("Digite sua idade aqui: "))
+                idade.push(arm_b)
+                soma += arm_b
+                nome = prompt("Digite seu nome")
+            }
+
+            let media = soma / idade.length
+            document.write("Media das Idades: " + media.toFixed(2))
+
+        </script>
+
+        
+    
+</body>
+</html>

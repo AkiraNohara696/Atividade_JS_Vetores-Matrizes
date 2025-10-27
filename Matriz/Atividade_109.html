@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 109</title>
+</head>
+<body>
+
+    <h3>Atividade 109</h3>
+    <h4>Escreva um programa que leia uma matriz 3x3
+        de números inteiros e verifique se ela é uma matriz identidade.</h4>
+
+        <script>
+
+              let matriz = []
+              let identidade = true
+
+            for(let i = 0; i < 3; i++){
+                matriz[i] = []
+                for(let j = 0; j < 3; j++ ){
+                    let valores = parseInt(prompt("Digite os valores da matriz 3x3"))
+                    matriz[i][j] = valores  
+
+            
+                    if (i == j && valores != 1) {
+                        identidade = false
+                    } else if (i != j && valores != 0) {
+                        identidade = false
+                    }
+                }
+            }
+
+            for(let i = 0; i < 3; i++){
+                for(let j = 0; j < 3; j++){
+                    document.write(matriz[i][j] + " ")
+                }
+                            document.write("<br>")
+            }
+
+        if (identidade) {
+            document.write("<br>identidade!")
+        } else {
+            document.write("<br>Não é identidade.")
+        }
+
+        </script>
+    
+</body>
+</html>

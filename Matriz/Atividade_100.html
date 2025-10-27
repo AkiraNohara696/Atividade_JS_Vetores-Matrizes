@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 100</title>
+</head>
+<body>
+
+    <h3>Atividade 100</h3>
+    <h4>Escreva um programa que leia uma matriz 3x3 de 
+        números inteiros e exiba o maior valor presente na matriz.</h4>
+
+        <script>
+
+            let matriz = []
+            let maior = 0
+
+            for(let i = 0; i < 3; i++){
+                matriz[i] = []
+                for(let j = 0; j < 3; j++){
+                    let valores = parseInt(prompt("Digite seu número aqui: "))
+                    matriz[i][j] = valores
+                    if(valores > maior){
+                        maior = valores
+                    }
+                } 
+            }
+
+            for(let i = 0; i < 3; i++){
+                for(let j = 0; j < 3; j++){
+                    document.write(matriz[i][j] + " ")
+                }
+                document.write("<br>")
+            }
+
+            document.write("<br>Maior: " + maior)
+
+        </script>
+
+
+</body>
+</html>

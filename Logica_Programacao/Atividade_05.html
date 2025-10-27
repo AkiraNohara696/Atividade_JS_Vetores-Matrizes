@@ -1,0 +1,37 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Atividade 05</title>
+    </head>
+    <body>
+
+        <h3>Atividade 05</h3>
+        <h4>Escreva um programa que leia o preço de um produto e a quantidade comprada, e 
+        calcule o valor total a ser pago com desconto de 10% se a quantidade for maior que 10 unidades.</h4>
+
+        <script>
+            let produto_valor = parseFloat(prompt("Qual o valor do produto? "))
+            let produto_quantidade = parseInt(prompt("Qual a quantidade? "))
+
+            let soma = produto_valor * produto_quantidade
+            
+            if(produto_quantidade >= 10 ){
+
+                
+                let desconto = soma * 0.10
+                let total_desconto = soma - desconto
+
+                document.write("Seu valor de compra ficou: " + total_desconto + "<br> você ganhou 10% por conta da quantia de produto")
+
+            }else{
+
+                document.write("Seu valor de compra ficou: " + soma)
+            }
+
+        </script>
+
+        
+    </body>
+    </html>

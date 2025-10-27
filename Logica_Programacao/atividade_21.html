@@ -1,0 +1,41 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Atividade 21</title>
+    </head>
+    <body>
+        
+        <h3>Atividade 14</h3>
+        <h4>Crie um programa que leia a idade de um grupo de pessoas e 
+            exiba quantas são menores de idade e quantas são maiores de idade.</h4>
+
+            <script>
+
+                let maior = 0
+                let menor = 0
+
+                let pessoas = parseInt(prompt("Digite quantas pessoas você quer saber se são maiores/menores de idade: "))
+
+                for(let i = 1; i <= pessoas; i++){
+
+                    let lista = parseFloat(prompt("Digite a idade da " + i + "° pessoa:" ))
+
+                    if(lista >= 18){
+                        maior += 1
+                    }else{
+                        menor += 1
+                    }
+
+                }
+
+                document.write("Temos um total de " + maior + " Maiores de 18 Anos e um total de " + menor + " Menores de idade")
+
+                
+
+            </script>
+        
+
+    </body>
+    </html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 09</title>
+</head>
+<body>
+
+
+    <h3>Atividade 09</h3>
+        <h4>Crie um programa que leia o 
+    valor do depósito mensal em uma poupança e a taxa de juros mensal, e calcule o montante após 12 meses.</h4>
+
+    <script>
+
+        let deposito = parseFloat(prompt("Quanto deseja depositar? "))
+
+        let total =  0
+
+        //sempre deixar com 0 para ser possível o calculo
+
+        for(let i = 1; i <= 12; i ++){
+
+         total += deposito 
+         //adiciona sempre o valor do deposito ao decorrer dos meses
+         total += total * 0.01
+         //faz o total + 1%
+
+        }
+
+        document.write("Seu total é: " + total.toFixed(2))
+
+        //To fixed deixa apenas com 2 casas decimais
+
+    </script>
+
+    
+    
+</body>
+</html>

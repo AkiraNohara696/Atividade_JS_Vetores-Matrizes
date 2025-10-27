@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 35</title>
+</head>
+<body>
+
+    <h3>Atividade 35</h3>
+    <h4>Escreva um programa que leia três números inteiros e exiba a média aritmética. 
+        Se a média for maior ou igual a 7, exiba a mensagem "Aprovado", caso contrário, exiba a mensagem "Reprovado".</h4>
+
+        <script>
+
+            let nota = []
+
+            for(let i = 1; i <= 3; i++ ){
+                nota[i] = parseFloat(prompt("Digite " + i + "° Nota: "))
+            }
+
+            let soma = (nota[1] + nota[2] + nota[3]) / 3 
+
+            document.write("Total da media: " + soma)
+
+            if(soma >= 7 ){
+                document.write("Aprovado!")
+            }else{
+                document.write("Reprovado!")
+            }
+
+
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 28</title>
+</head>
+<body>
+
+    <h3>Atividade 28</h3>
+    <h4>Faça um programa que leia o peso e a altura de
+        uma pessoa e exiba o seu Índice de Massa Corporal (IMC) e a sua classificação. Considere a tabela de classificação do IMC.</h4>
+    
+        <script>
+
+            let altura = parseFloat(prompt("Digite sua altura em cm: "))
+            let peso = parseFloat(prompt("Digite seu peso: "))
+
+            altura = (altura / 100)
+
+            let imc =  peso / Math.pow(altura, 2) 
+            document.write("Seu imc é: " + imc)
+
+        </script>
+
+</body>
+</html>

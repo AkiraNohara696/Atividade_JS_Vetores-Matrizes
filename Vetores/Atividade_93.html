@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 93</title>
+</head>
+<body>
+
+    <h3>Atividade 93</h3>
+    <h4>Faça um programa que 
+        leia 10 números inteiros e exiba quantos deles estão no intervalo de 10 a 50.</h4>
+
+        <script>
+
+            let num = []
+            let total = 0
+
+            for(let i = 0; i < 10; i++){
+                num[i] = parseInt(prompt("Digite seu " + (i+1) + "° Número"))
+                if(num[i] >= 10 && num[i] <= 50){
+                    total++
+                }
+            }
+
+            document.write(total)
+
+        </script>
+
+</body>
+</html>

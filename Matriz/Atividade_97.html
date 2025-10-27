@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 97</title>
+</head>
+<body>
+
+    <h3>Atividade 97</h3>
+    <h4>Escreva um programa que leia uma matriz 2x2 de números inteiros 
+        e calcule a soma de todos os elementos.</h4>
+
+    <script>
+
+        let matriz = []
+
+        for(let i = 0; i < 2; i++){
+            matriz[i] = []
+            for(let j = 0; j < 2; j++){
+                let valores = parseInt(prompt("Digite o número da matriz 2X2"))
+                matriz[i][j] = valores
+            }
+        }
+
+        let soma = 0
+
+        for(let i = 0; i < 2; i++){
+            for(let j = 0; j < 2; j++){
+                document.write(matriz[i][j] + " ")
+                 soma += matriz[i][j]
+            }
+            document.write("<br>")
+        }
+
+        document.write("<br>total: " + soma)
+
+
+    </script>
+
+</body>
+</html> 
